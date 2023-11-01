@@ -38,7 +38,7 @@
 
 SMS fraud is a growing concern in the digital age, targeting unsuspecting individuals through deceptive text messages. Such dishonesty might take the form of anything from suspicious deals to outright fraud. 
 
-One of the best ways to safeguard oneself against [SMS Fraud ](https://secgen.com/online-fraud-detection.php) is to familiarise oneself with its various manifestations, its methods of operation, the channels through which complaints may be filed, and the nature of [SMS pumping fraud](https://en.wikipedia.org/wiki/Traffic_pumping). 
+One of the best ways to safeguard oneself against [SMS Fraud ](https://secgen.com/online-fraud-detection.php) is to familiarise oneself with its various manifestations, its methods of operation, the channels through which complaints may be filed, and the nature ofSMS pumping fraud. 
 
 In this article, we're going into the murky world of SMS fraud and reveal the strategies used by fraudsters, along with some tips for how to protect yourself.
 
@@ -101,6 +101,6 @@ The easiest way to combat SMS pumping fraud is to take preventative measures and
 
 **Secure Your Digital World with SecGen**
 
-[SecGen](https://secgen.com/online-fraud-detection.php) stands out as the crucial ally, with innovative means of protection against the complex strategies of SMS fraud. 
+[SecGen](https://secgen.com/) stands out as the crucial ally, with innovative means of protection against the complex strategies of SMS fraud. 
 
 When it comes to protecting their private and business communications, both individuals and companies can benefit from using SecGen. Keep in mind that taking preventative measures with SecGen to combat SMS fraud can make a world of difference.
